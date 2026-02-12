@@ -1,5 +1,9 @@
 # Welcome to the EquityTools wiki
 
+## Project Overview
+
+EquityTools is a collection of quantitative finance related Jupyter notebooks covering stock DCF valuation, volatility modeling, option pricing, and predictive analytics.
+
 ## Roadmap
 
 ### Simulation of Returns
