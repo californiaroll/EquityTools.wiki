@@ -11,7 +11,9 @@ EquityTools is a collection of quantitative finance related Jupyter notebooks co
     It helps others discover the project and shows support for continued development.
 
 2.  **Open an Issue**
+
     Use the GitHub Issues tab to:
+
     - Report Bugs
     - Request new features.
     - Suggest improvements
