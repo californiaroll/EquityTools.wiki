@@ -1,5 +1,9 @@
 # Welcome to the EquityTools wiki
 
+<img width="153" height="153" alt="jonathan_starr_headshot_small" src="https://github.com/user-attachments/assets/323fa881-15ec-4392-a2a8-623fcebd7bc8" />
+
+Please visit me on LinkedIn: <https://www.linkedin.com/in/jonathan-starr-profile/>
+
 ## Project Overview
 
 EquityTools is a collection of quantitative finance related Jupyter notebooks covering stock DCF valuation, volatility modeling, option pricing, and predictive analytics.
